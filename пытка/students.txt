@@ -1,0 +1,3 @@
+# students.txt — студенты
+# STUDENT;id;login;hash;fio;active;course;age;faculty;score;petition;debt;priv_cat;priv_sub;settled;dorm
+STUDENT;2;fff;f37a50f9$689837927b6aa661fc71310339f29fa4f9b7ff3c8c2fdf6fbf10d64ed2332848;fff;1;5;52;fgh;5.00;0;0;0;0;0;0

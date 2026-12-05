@@ -1,0 +1,3 @@
+# requests.txt — заявки студентов на подтверждение
+# REQ;id;student_id;type;target_dorm;details;status;date;handled_by;admin_comment
+REQ;1;2;1;0;Подана при регистрации;0;28.11.2026;;

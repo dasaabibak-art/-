@@ -1,0 +1,3 @@
+# dormitories.txt — общежития
+# DORM;number;address;head_fio;total_places;occupied;type
+DORM;0;0;0;0;0;0
